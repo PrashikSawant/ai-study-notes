@@ -136,7 +136,8 @@ GROQ_API_KEY = "Add your API KEY here"
 I am Prashik — an aspiring AI Engineer on a 4-month intensive
 journey to become job-ready in Generative AI Engineering.
 
-Follow my journey → [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN-HERE)
+Follow my journey → [LinkedIn](https://www.linkedin.com/in/prashik-sawant-ds)
+
 See all projects → [GitHub](https://github.com/PrashikSawant)
 
 ---
